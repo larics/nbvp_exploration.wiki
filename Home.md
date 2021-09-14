@@ -6,5 +6,5 @@ Proposed exploration planner randomly samples viewpoints in the environment. It 
 ## Contents
 * [Installation Instructions](https://github.com/larics/nbvp_exploration/wiki/Installation-Instructions)
 * [Launching the Exploration Planner](https://github.com/larics/nbvp_exploration/wiki/Launching-the-Exploration-Planner)
-* [Visualization](https://github.com/larics/nbvp_exploration/wiki/Visualization)
+* [Parameters and Topics](https://github.com/larics/nbvp_exploration/wiki/Parameters-and-Topics)
 * [Demo Scenario](https://github.com/larics/nbvp_exploration/wiki/Demo-Scenario)
