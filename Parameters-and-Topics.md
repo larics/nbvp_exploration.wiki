@@ -1,6 +1,6 @@
 # Parameters
 
-Parameters used in the shadowcasting-based NBV exploration planner are located in **nbvp_exploration/nbvp/config** folder and defined in the .yaml files. Each scenario has its own .yaml file. 
+Parameters used in the shadowcasting-based NBV exploration planner are located in **nbvp_exploration/interface_nbvp_rotors/resource/** folder and defined in the .yaml files. Each scenario has its own .yaml file. 
 
 * ```resolution```: The OctoMap resolution (double)
 * ```bbx_minX```: Minimum x-coordinate value of the scenario in the  ```global_frame``` . This bounds the path planning and exploration (double)
